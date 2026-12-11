@@ -1,0 +1,10 @@
+$(window).on('load',()=>setTimeout(()=>$('#loader').addClass('off'),900));
+$(window).on('scroll',()=>{$('#nav').toggleClass('sc',scrollY>60);$('#hbg').css('transform',`translateY(${scrollY*.25}px) scale(1.05)`)});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+window.reveal=()=>document.querySelectorAll('.rv:not(.in),.cc:not(.obs)').forEach(el=>{if(el.classList.contains('cc')){el.classList.add('obs','rv')}io.observe(el)});
+const co=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;co.unobserve(e.target);const el=e.target,n=+el.dataset.n,t=1800,s=performance.now();(function f(now){const p=Math.min((now-s)/t,1);el.textContent=Math.round(n*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)})(s)}),{threshold:.5});
+$(function(){reveal();document.querySelectorAll('.ct').forEach(el=>co.observe(el));
+ $(document).on('mousemove',e=>$('#cur').css({left:e.clientX,top:e.clientY}));
+ $(document).on('mouseenter','a,button,.ci,figure',()=>$('#cur').css({width:38,height:38,background:'rgba(129,196,255,.15)'})).on('mouseleave','a,button,.ci,figure',()=>$('#cur').css({width:18,height:18,background:'none'}));
+ new MutationObserver(reveal).observe(document.getElementById('grid'),{childList:true});
+});

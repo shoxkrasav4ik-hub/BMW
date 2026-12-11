@@ -1,0 +1,62 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BMW M · ALPINA — The Ultimate Driving Machine</title>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+<link href="./style.css" rel="stylesheet"><link href="./responsive.css" rel="stylesheet"></head>
+<body>
+<div id="loader"><svg viewBox="0 0 100 100" width="110"><circle cx="50" cy="50" r="46" fill="#111" stroke="#fff" stroke-width="3"/><path d="M50 8a42 42 0 0 1 42 42H50z M50 92A42 42 0 0 1 8 50h42z" fill="#1c69d4"/><path d="M8 50A42 42 0 0 1 50 8v42z M92 50a42 42 0 0 1-42 42V50z" fill="#fff"/></svg><p>BMW</p></div>
+<div id="cur"></div>
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="nav"><div class="container">
+<a class="navbar-brand" href="#home"><svg viewBox="0 0 100 100" width="38"><circle cx="50" cy="50" r="46" fill="#111" stroke="#fff" stroke-width="4"/><path d="M50 8a42 42 0 0 1 42 42H50z M50 92A42 42 0 0 1 8 50h42z" fill="#1c69d4"/><path d="M8 50A42 42 0 0 1 50 8v42z M92 50a42 42 0 0 1-42 42V50z" fill="#fff"/></svg> BMW</a>
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#mn"><span class="navbar-toggler-icon"></span></button>
+<div class="collapse navbar-collapse" id="mn"><ul class="navbar-nav mx-auto">
+<li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+<li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="#models" data-bs-toggle="dropdown">BMW Models</a><ul class="dropdown-menu"><li><a class="dropdown-item flt" href="#models" data-f="all">All Models</a></li><li><a class="dropdown-item flt" href="#models" data-f="suv">SUV</a></li><li><a class="dropdown-item flt" href="#models" data-f="cl">Classics</a></li></ul></li>
+<li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="#mpower" data-bs-toggle="dropdown">BMW M</a><ul class="dropdown-menu"><li><a class="dropdown-item" href="#mpower">M Power</a></li><li><a class="dropdown-item flt" href="#models" data-f="m">M Models</a></li><li><a class="dropdown-item flt" href="#models" data-f="cs">CS / CSL</a></li></ul></li>
+<li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="#alpina" data-bs-toggle="dropdown">ALPINA</a><ul class="dropdown-menu"><li><a class="dropdown-item" href="#alpina">ALPINA Department</a></li><li><a class="dropdown-item flt" href="#models" data-f="al">ALPINA in Catalog</a></li></ul></li>
+<li class="nav-item"><a class="nav-link" href="#history">History</a></li><li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li><li class="nav-item"><a class="nav-link" href="#about">About</a></li><li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li></ul>
+<div class="d-flex gap-3 align-items-center"><a href="#models" id="sbtn" class="ic" title="Search">&#128269;</a><a href="#favs" class="ic" title="Favorites">&#9829;<span id="fc">0</span></a></div></div></div></nav>
+
+<header id="home"><div class="hbg" id="hbg"></div><div class="container hc">
+<h5 class="rv"><span class="mb"></span> BMW M5 · M POWER</h5><h1 class="rv">THE ULTIMATE<br>DRIVING MACHINE</h1>
+<p class="rv">625 hp of twin-turbo V8 fury wrapped in executive-class refinement. Engineered on the Nürburgring, built for the road.</p>
+<div class="rv"><a href="#models" class="btn bm">Explore Models</a> <a href="#history" class="btn bo">Discover BMW</a></div></div></header>
+
+<section id="models" class="py-5"><div class="container"><h2 class="sh rv">BMW MODELS</h2>
+<div class="row g-3 mb-4 rv"><div class="col-md-5"><input id="q" class="form-control fi" placeholder="Search model name…"></div>
+<div class="col-md-3"><select id="so" class="form-select fi"><option value="">Sort by…</option><option value="pa">Lowest price</option><option value="pd">Highest price</option><option value="hp">Horsepower</option><option value="nm">Torque</option></select></div>
+<div class="col-md-4 d-flex flex-wrap gap-2" id="fb"><button class="fbtn on" data-f="all">All</button><button class="fbtn" data-f="m">M</button><button class="fbtn" data-f="cs">CS/CSL</button><button class="fbtn" data-f="suv">SUV</button><button class="fbtn" data-f="cl">Classic</button><button class="fbtn" data-f="al">ALPINA</button></div></div>
+<div class="row g-4" id="grid"></div><p id="none" class="text-center d-none">No vehicles match.</p></div></section>
+
+<section id="mpower"><div class="container"><h5 class="rv">1972 — M GmbH</h5><h2 class="sh rv">BMW <span class="mc">M</span> POWER</h2>
+<div class="mstripe"><i></i><i></i><i></i></div>
+<p class="rv lead col-lg-8">BMW Motorsport GmbH was founded in 1972 to run BMW's racing programme. Its first road car, the M1 (1978), began a lineage of M3, M5 and M2 models: Competition adds power and sharper chassis tuning, CS is a track-focused limited run, and CSL means "Coupé Sport Leichtbau" — lightweight.</p>
+<div class="owl-carousel owl-theme" id="mcar"></div></div></section>
+
+<section id="alpina"><div class="container"><h6 class="rv gold">ALPINA BURKARD BOVENSIEPEN · BUCHLOE</h6><h2 class="sh rv">BMW ALPINA — EXCLUSIVE PERFORMANCE.</h2>
+<p class="rv lead col-lg-8">Hand-finished interiors, Lavalina leather, and effortless long-distance speed. ALPINA is the quiet alternative to M — luxury first, velocity close behind.</p>
+<div class="row g-4" id="agrid"></div></div></section>
+
+<section id="history" class="py-5"><div class="container"><h2 class="sh rv">BMW HISTORY</h2><div class="tl" id="tl"></div></div></section>
+
+<section id="stats" class="py-5"><div class="container"><h2 class="sh rv">BMW IN NUMBERS</h2><div class="row g-4 text-center">
+<div class="col-6 col-lg-3"><div class="sc"><b class="ct" data-n="1916">0</b><span>Year founded</span></div></div>
+<div class="col-6 col-lg-3"><div class="sc"><b class="ct" data-n="1972">0</b><span>BMW M founded</span></div></div>
+<div class="col-6 col-lg-3"><div class="sc"><b><span class="ct" data-n="2554">0</span>k</b><span>BMW Group deliveries, 2023 (annual, all brands)</span></div></div>
+<div class="col-6 col-lg-3"><div class="sc"><b><span class="ct" data-n="202">0</span>k</b><span>BMW M cars sold, 2023 (annual)</span></div></div></div>
+<p class="small text-secondary mt-3">Figures from BMW Group reporting, rounded; verify against the BMW Group Annual Report. Annual sales are not cumulative production; no cumulative total is shown.</p></div></section>
+
+<section id="gallery" class="py-5"><div class="container"><h2 class="sh rv">GALLERY</h2><div class="mas" id="mas"></div></div></section>
+<section id="favs" class="py-5"><div class="container"><h2 class="sh rv">YOUR FAVORITES</h2><div class="row g-4" id="fgrid"></div><p id="fnone" class="text-center">No favorites yet — tap the heart on any car.</p></div></section>
+<section id="about" class="py-5"><div class="container"><h2 class="sh rv">ABOUT</h2><p class="lead col-lg-8">An independent fan-built showcase. Specifications are approximate manufacturer figures for typical markets; prices are indicative USD and vary. Not affiliated with BMW AG or ALPINA.</p></div></section>
+<footer id="contact"><div class="container"><div class="row g-4"><div class="col-md-4"><h4>BMW</h4><p>Hello@bmw-showcase.example<br>+49 89 0000 0000</p><a class="soc" href="https://www.facebook.com/bmw" target="_blank">Facebook</a> <a class="soc" href="https://www.instagram.com/bmw" target="_blank">Instagram</a> <a class="soc" href="https://www.youtube.com/bmw" target="_blank">YouTube</a></div>
+<div class="col-md-4"><h6>Navigate</h6><a href="#models">Models</a><br><a href="#mpower">BMW M</a><br><a href="#history">History</a><br><a href="#gallery">Gallery</a></div>
+<div class="col-md-4"><h6>ALPINA</h6><a href="#alpina">Department</a><br><a class="flt" data-f="al" href="#models">All ALPINA</a><br><a href="#" id="pp">Privacy policy</a></div></div><p class="mt-4 small">© 2026 Fan showcase. BMW, M and ALPINA are trademarks of their owners.</p></div></footer>
+
+<div class="modal fade" id="dm" tabindex="-1"><div class="modal-dialog modal-fullscreen"><div class="modal-content"><button class="btn-close btn-close-white cl" data-bs-dismiss="modal"></button><div class="container py-5"><div class="row g-4"><div class="col-lg-7"><div id="dc" class="carousel slide"><div class="carousel-inner" id="di"></div><button class="carousel-control-prev" data-bs-target="#dc" data-bs-slide="prev"><span class="carousel-control-prev-icon"></span></button><button class="carousel-control-next" data-bs-target="#dc" data-bs-slide="next"><span class="carousel-control-next-icon"></span></button></div></div><div class="col-lg-5" id="dt"></div></div></div></div></div></div>
+<div id="lb"><img alt=""></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+<script src="./script.js"></script><script src="./animation.js"></script></body></html>
